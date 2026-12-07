@@ -4,13 +4,13 @@
 
 # Utfordring 1
 ## Generell informasjon
-- Innleveringen skal skje individuelt
-- **Fristen for innlevering er:  tid kl XX**
+- Innleveringen skal skje individuelt, selv om dere jobber sammen i gruppe
+- **Fristen for innlevering er:  **19. februar kl 16:00**.
 - Innleveringen kan gi maks tre poeng 
 - For å kvalifisere til poeng må dere ha prøvd å løse alle oppgavene. Innleveringer med blanke svar vil ikke bli evaluert.
 - De ulike deloppgavene teller nødvendigvis ikke likt til totalpoeng.
 - Oppgaven skal leveres inn skriftlig i Canvas.
-- **NB! Filen skal ha navn med følgende struktur: kandidatnrstudent1_utf1.pdf (eller docx)**
+- **NB! Filen skal ha navn med følgende struktur: kandidatnrstudent1_kandidatnrstudent2_utf1.pdf (eller docx)**
 - Oppgaven skal leveres som word-fil eller pdf-fil. Filer som ikke er rendret vil behandlet som blank innlevering.
 - Koden skal leveres i et separat dokumentet (qmd-fil er ok) eller som appendiks til oppgaven.
 - Husk KI-erklæring.
