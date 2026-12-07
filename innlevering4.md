@@ -4,12 +4,12 @@
 
 # Utfordring 2
 ## Generell informasjon
-- <span style="color:OrangeRed;"> Fristen for innlevering er: XX. mars XX </span>
+- <span style="color:OrangeRed;"> Fristen for innlevering er: 19. mars kl. 16:00 </span>
 - Innleveringen kan gi maks tre poeng 
 - For å kvalifisere til poeng må dere ha prøvd å løse alle oppgavene. Innleveringer med blanke svar vil ikke bli evaluert.
 - De ulike deloppgavene teller nødvendigvis ikke likt til totalpoeng.
 - Oppgaven skal leveres inn skriftlig i Canvas.
-- **NB! Filen skal ha navn med følgende struktur: [ditt kandidatnummer]sok_2303_v26_utf2.pdf (eller docx)**
+- **NB! Filen skal ha navn med følgende struktur: kandidatnummerstudent1_kandidatnummer2_sok_2303_v27_utf2.pdf (eller docx)**
 - Oppgaven skal leveres som word-fil eller pdf-fil. Filer som ikke er rendret vil behandlet som blank innlevering.
 - Koden skal leveres i et separat dokumentet (qmd-fil er ok) eller som appendiks til oppgaven.
 - Bruk av KI skal rapporteres.
