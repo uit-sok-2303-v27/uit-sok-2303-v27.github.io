@@ -3,8 +3,8 @@
 <!-- Gjør endringer under her -->
 
 # Flervalgstest 2
-### <span style="color:OrangeRed;"> Tid: XX. YY, kl 10:15 - 12:00</span>
-### <span style="color:OrangeRed;"> Testen gjennomføres fysisk i rom HHT XX.XXXX </span>
+### <span style="color:OrangeRed;"> Dato: 12. mars. Tid: kl 10:15 - 12:00</span>
+### <span style="color:OrangeRed;"> Testen gjennomføres fysisk i rom HHT 02.216 </span>
 
 Denne testen innholder spørsmål knyttet til **Tema 2 og Tema 3**. Hvert spørsmål har ett riktig svar, og tre feilsvar.
 Makspoeng på testen er 2 poeng. For å få poeng på testen må du ha minst 25% riktige svar. Gitt at du har minst 25% riktige svar beregnes poengen prosent riktige svar x 2. Poengen blir avrundet til en desimal. Testen skal tas individuelt.
