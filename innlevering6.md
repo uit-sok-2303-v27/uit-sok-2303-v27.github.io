@@ -5,12 +5,12 @@
 # Utfordring 3
 ## Generell informasjon
 - Innleveringen skal skje individuelt
-- <span style="color:OrangeRed;"> Fristen for innlevering er XX. XXXX kl. 16:00 </span>
+- <span style="color:OrangeRed;"> Fristen for innlevering er 11 mai. kl. 16:00 </span>
 - Innleveringen kan gi maks tre poeng 
 - For å kvalifisere til poeng må dere ha prøvd å løse alle oppgavene. Innleveringer med blanke svar vil ikke bli evaluert.
 - De ulike deloppgavene teller nødvendigvis ikke likt til totalpoeng.
 - Oppgaven skal leveres inn skriftlig i Canvas.
-- **NB! Filen skal ha navn med følgende struktur: kandidatnrstudent1_utf3.pdf (eller docx)**
+- **NB! Filen skal ha navn med følgende struktur: kandidatnrstudent1_kandidatnrstudent2_utf1_sok_2303_v27.pdf (eller docx)**
 - Oppgaven skal leveres som word-fil eller pdf-fil. Filer som ikke er rendret vil behandlet som blank innlevering.
 - Koden skal leveres i et separat dokumentet (qmd-fil er ok) eller som appendiks til oppgaven.
 - Bruk av KI skal rapporteres i en appendiks til oppgaven. Sjekk at eventuelle lenker fungerer.
