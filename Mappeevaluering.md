@@ -5,7 +5,7 @@
 # Mappeevaluering
 Mappeevalueringen består av 6 innleveringer. Det er to type innleveringer: tre **flervalgstester** (multiple choice) og tre **utfordringer** (skriftlige innleveringer). Hver innlevering er knyttet til en eller flere moduler (eller tema) i kurset, og til spesielle kapitler i pensumbøkene.
 
-Enhver **skriftlig innlevering** (utfordring) kan gi 0 til 3 poeng. Enhver **flervalgstest** kan gi 0 til 2 poeng. Totalt kan altså innleveringene gi 15 poeng. Karakteren på mappen avhenger total poeng på alle innleveringer. 
+
 
 Skriftlige innleveringer kan gjennomføres i grupper om 1 - 3 personer.
 Flervalgstest gjennomføres individuelt. 
@@ -31,9 +31,6 @@ Hvis du er fraværende uten giltig grunn, vil du få null poeng fra testen med t
 Denne siden inneholder installasjonsfiler for Windows, macOS og iOS. Før hver flervalgs-test får du en .seb-fil som åpner testen i SEB. Denne distribueres via Canvas. Når du åpner filen, starter flervalgstesten i sikkert eksamensmodus.
 Før de tellende flervalgstestene gjennomfører vi en egen prøve-SEB. Dette gir deg mulighet til å prøve opplegget på forhånd og sikre at SEB og som de skal før selve flervalgstestdagene.
 
-### Evaluering av flervalgstester
-For å få poeng på flervalgstesten må du ha minst 25% riktige svar. Hvis du har det, vil poengen din bli: prosent riktige svar x 2 (f.eks 0.75x2 = 1.5). 
-Alle spørsmål på flervalgtestene på sok-2303 har fire svaralternativer hvorav bare ett er riktig.  
 
 ## Utfordringer (innlevering 2, 4, og 5)
 Hver utfordring vil ha flere deloppgaver. Noen av oppgavene er matematiske, andre er mer rettet mot diskusjon, og i noen av dem skal dere bruke data og enklere statistisk analyse. 
@@ -46,62 +43,10 @@ Utfodringene skal leveres i Canvas. Kode og redegjørelser for bruk av kunstig i
 
 **NB: Det er utrolig viktig at dere bruker følgende navn på deres innlevering! "[kandidatnummer]sok_2303_v26_utf[utfordringsnummer]"**
 Vi trenger kandidatnummer for å gi en eventuell klagekommisjon tilgang til din oppgave. 
- 
-### Evaluering av utfordringer
-Utfordringene blir bedømt i henhold til regelen i Tabell 2. Hver innlevering kan gi maks tre poeng. Det vil være mulig å få halve og hele poeng på utfordringene (altså 0, 0.5, 1, 1.5, 2, 2.5, eller 3).
+
 
 **NB: Hver utfordring består av flere deloppgaver. Alle deloppgavene må besvares. Hvis minst én av deloppgavene ikke er besvart, eller er besvart svært ufullstendig eller feilaktig, er det fullt mulig å få null poeng på innleveringen.**
 
-**Tabell 2.** Regel for poengsetting av innleveringsoppgaver
-<table>
-  <tr>
-    <th>Poeng</th>
-    <th>Beskrivelse</th>
-  </tr>
-  <tr>
-    <td>3</td>
-    <td>
-      <ul>
-        <li>Oppgaven inneholder korrekte eller veldig nært korrekte løsninger på alle deloppgaver.</li>
-        <li>Dersom det er feil og mangler, er disse små og uviktige.</li>
-        <li>Oppgaven er veldig godt skrevet og strukturert, og det er veldig enkelt å lese oppgaven og forstå innholdet.</li>
-        <li>Du viser at du har veldig god forståelse for hva du har gjort.</li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <td>2</td>
-    <td>
-      <ul>
-        <li>Oppgaven inneholder løsninger på alle deloppgaver, og de fleste løsningene er korrekte eller veldig nært korrekte.</li>
-        <li>Det er noen feil i noen løsninger, men disse er ikke fundamentale (vitner ikke om store mangler i forståelse).</li>
-        <li>Oppgaven er godt skrevet og strukturert, og det er enkelt å lese oppgaven og forstå innholdet.</li>
-        <li>Du viser at du har god forståelse for hva du har gjort i de fleste oppgavene. Det er ikke tegn på at du har alvorlige mangler i forståelse.</li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <td>1</td>
-    <td>
-      <ul>
-        <li>Oppgaven inneholder løsninger på alle deloppgaver, men...</li>
-        <li>Noen av løsningene har feil som vitner om alvorlig mangel i forståelse, eller...</li>
-        <li>Det er vanskelig å lese og forstå hva du har gjort.</li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <td>0</td>
-    <td>
-      <ul>
-        <li>Oppgaven mangler løsninger på noen oppgaver, eller...</li>
-        <li>Flere av løsningene vitner om alvorlige mangler i forståelse.</li>
-        <li>Det går ikke an å følge hva studentene gjør og hvorfor, eller...</li>
-        <li>Kode og/eller bruk av KI blir ikke gjort rede for.</li>
-      </ul>
-    </td>
-  </tr>
-</table>
 
 ### Plagiat og juks
 
