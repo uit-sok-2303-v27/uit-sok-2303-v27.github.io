@@ -6,6 +6,9 @@
 # Videoer
 Her finner du lenker til alle video-forelesninger på kurset. Siden oppdateres fortløpende
 
+## Matematikk
+* [econhelp - flere korte videoer som går igjennom matteregler](https://www.youtube.com/watch?v=sROrxh2fAfc&list=PLrip9ayy_b98abPi3IKC0tnibK3ZdOH8Q&index=1)
+
 ## Videoer [Tema 1](tema1.md)<a name="v_t1"></a>
 Her finner du video-forelesninger lenket til Tema 1
 * [v1.3 - Individets optimale valg av konsum og fritid. Grafisk analyse](https://youtu.be/nqe0E1qLSmI)
