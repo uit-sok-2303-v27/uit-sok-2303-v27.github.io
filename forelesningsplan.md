@@ -10,14 +10,14 @@
 | 6 |  | |  |  | **S.T1 [Flervalgstest 1](Innlevering1.md)** |
 | 7 |  |**S.U1 – [Utfordring 1](Innlevering2.md)**   |  |  | **Frist – [Utfordring 1](Innlevering2.md)** |  
 | 8 |  | **F3.1 – Minstelønn (AM)** <br> Boeri & van Ours k. 2 Videoer:[v3.1 - v3.5](video.md#tema3) | | **F3.2 – Fagforeninger (AM)** <br> Boeri & van Ours k. 3 Videoer:[v3.1 - v3.5](video.md#tema3)  | | 
-| 9 |  | **F3.3 – Den nordiske arbeidsmarkedsmodellen (AM)** <br> NOU 2021:9 kap. 3  |  | | **S3.1** (DT-lab)  |
+| 9 |  | **F3.3 – Den nordiske arbeidsmarkedsmodellen (AM)** <br> NOU 2021:9 kap. 3  |  |  **S3.1** (DT-lab)  | |
 | 10 |  | |  |  | **S.T2 [Flervalgstest 2](Innlevering3.md)** |
 | 11 |  |  **S.U2 – [Utfordring 2](Innlevering4.md)**|  |  |**Frist – [Utfordring 2](Innlevering4.md)**   | 
 | 12 |  |  |  |  | |  |
 | 13 |  | | **F4.1 – Argumenter for offentlig finansiert trygd (1) (DC)** <br> Barr k. 4 og 6 | **F4.2 – Argumenter for offentlig finansiert trygd (2)(DC)** <br> Barr k. 4 og 6 |Videoer: [v4.2 - v4.3](video.md#tema4) | 
 | 14 |  | **F4.3 – Problemer og løsninger (AM)** <br> Boeri & van Ours k. 12 Videoer: [v4.1](video.md#tema4) |  **F4.4 – Alderspensjon (DC)** <br> Barr k. 3, 4 og 7 |   **S4.1 (DT-lab)** |  |
 | 15 |  |  |  | | |  |
-| 16 |  ||**F5.1 – Migrasjon (AM)** <br> Boeri & van Ours k. 9; NOU 2011:7 kap. 3–5  |  | **F5.2 – Fremtidige utfordringer for den norske modellen (DC)** <br> Barr k. 12  |  **S5.1 (DT-lab)** |
+| 16 |  |**F5.1 – Migrasjon (AM)** <br> Boeri & van Ours k. 9; NOU 2011:7 kap. 3–5  |  | **F5.2 – Fremtidige utfordringer for den norske modellen (DC)** <br> Barr k. 12  |  **S5.1 (DT-lab)** |
 | 17 |  |  | |  |**S.T3 [Flervalgstest 3](Innlevering5.md)**|
 | 18 |  || |  |   | 
 | 19 |   **S.U4 – [Utfordring 3](Innlevering5.md)** | |  | |**Frist – [Utfordring 3](Innlevering5.md)**  |
