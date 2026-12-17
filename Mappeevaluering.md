@@ -21,7 +21,7 @@ Flervalgstest gjennomføres individuelt.
 | [Innlevering 5 - Flervalgstest](Innlevering5.md) | <span style="color:OrangeRed;">30. april 10:15 - 12:00 </span> | HHT 02.216 Økonomen |
 | [Innlevering 6 - Utfordring](Innlevering6.md) | <span style="color:OrangeRed;"> 14. mai 16:00 </span>  | Canvas - innlevering |
 
-## Flervalgstester (innlevering 1, 3, og 6)
+## Flervalgstester (innlevering 1, 3, og 5)
 Flervalgstestene vil innholde 15 - 25 spørsmål. Hvert spørsmål vil ha fire svarsalternativer, der et svarsalternativ er riktig. 
 Alle flervalgstestene gjennomføres **fysisk** i rom HHT 02.216 Økonomen. Vi har rommet i 2 timer, men vil kun bruke 1 time til testen. 
 De samme regler som gjelder ved eksamen, gjelder også for flervalgstestene. Hvis du har giltig årsak til at du ikke kan ta testen på angitt tidspunkt, vil vi se til at du får ta testen seinere. For dette trengs inntyg (f.eks. legeerklæring). 
@@ -32,7 +32,7 @@ Denne siden inneholder installasjonsfiler for Windows, macOS og iOS. Før hver f
 Før de tellende flervalgstestene gjennomfører vi en egen prøve-SEB. Dette gir deg mulighet til å prøve opplegget på forhånd og sikre at SEB og som de skal før selve flervalgstestdagene.
 
 
-## Utfordringer (innlevering 2, 4, og 5)
+## Utfordringer (innlevering 2, 4, og 6)
 Hver utfordring vil ha flere deloppgaver. Noen av oppgavene er matematiske, andre er mer rettet mot diskusjon, og i noen av dem skal dere bruke data og enklere statistisk analyse. 
 For alle oppgaver gjelder at dere må gi økonomisk intuisjon til deres svar dvs. sammenhengene på samfunnsøkponomiske mekanismer bak deres resultater klargjøres og forklares. 
 
