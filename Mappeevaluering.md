@@ -18,8 +18,8 @@ Flervalgstest gjennomføres individuelt.
 | [Innlevering 2 - Utfordring 1](Innlevering2.md) | <span style="color:OrangeRed;">19. februar 16:00</span> | Canvas-innlevering |
 | [Innlevering 3 - Flervalgstest](Innlevering3.md) | <span style="color:OrangeRed;">12. mars  10:15 - 12:00</span> | HHT 02.216 Økonomen |
 | [Innlevering 4 - Utfordring 2](Innlevering4.md) | <span style="color:OrangeRed;">19. mars 16:00</span> | Canvas-innlevering |
-| [Innlevering 5 - Utfordring 3](Innlevering5.md) | <span style="color:OrangeRed;">30. april 10:15 - 12:00 </span> | HHT 02.216 Økonomen |
-| [Innlevering 6 - Flervalgstest](Innlevering6.md) | <span style="color:OrangeRed;"> 11. mai 16:00 </span>  | Canvas - innlevering |
+| [Innlevering 5 - Flervalgstest](Innlevering5.md) | <span style="color:OrangeRed;">30. april 10:15 - 12:00 </span> | HHT 02.216 Økonomen |
+| [Innlevering 6 - Utfordring](Innlevering6.md) | <span style="color:OrangeRed;"> 14. mai 16:00 </span>  | Canvas - innlevering |
 
 ## Flervalgstester (innlevering 1, 3, og 6)
 Flervalgstestene vil innholde 15 - 25 spørsmål. Hvert spørsmål vil ha fire svarsalternativer, der et svarsalternativ er riktig. 
