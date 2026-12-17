@@ -5,7 +5,7 @@
 # Mappeevaluering
 Mappeevalueringen består av 6 innleveringer. Det er to type innleveringer: tre **flervalgstester** (multiple choice) og tre **utfordringer** (skriftlige innleveringer). Hver innlevering er knyttet til en eller flere moduler (eller tema) i kurset, og til spesielle kapitler i pensumbøkene.
 
-
+Enhver innlevering kan gi 0 til 3 poeng. Totalt kan altså innleveringene gi 18 poeng. Karakteren på mappen avhenger total poeng på alle innleveringer. 
 
 Skriftlige innleveringer kan gjennomføres i grupper om 1 - 3 personer.
 Flervalgstest gjennomføres individuelt. 
@@ -47,6 +47,61 @@ Vi trenger kandidatnummer for å gi en eventuell klagekommisjon tilgang til din 
 
 **NB: Hver utfordring består av flere deloppgaver. Alle deloppgavene må besvares. Hvis minst én av deloppgavene ikke er besvart, eller er besvart svært ufullstendig eller feilaktig, er det fullt mulig å få null poeng på innleveringen.**
 
+### Evaluering av utfordringer
+Utfordringene blir bedømt i henhold til regelen i Tabell 2. Hver innlevering kan gi maks tre poeng. Det vil være mulig å få halve og hele poeng på utfordringene (altså 0, 0.5, 1, 1.5, 2, 2.5, eller 3).
+
+**NB: Hver utfordring består av flere deloppgaver. Alle deloppgavene må besvares. Hvis minst én av deloppgavene ikke er besvart, eller er besvart svært ufullstendig eller feilaktig, er det fullt mulig å få null poeng på innleveringen.**
+
+**Tabell 2.** Regel for poengsetting av innleveringsoppgaver
+<table>
+  <tr>
+    <th>Poeng</th>
+    <th>Beskrivelse</th>
+  </tr>
+  <tr>
+    <td>3</td>
+    <td>
+      <ul>
+        <li>Oppgaven inneholder korrekte eller veldig nært korrekte løsninger på alle deloppgaver.</li>
+        <li>Dersom det er feil og mangler, er disse små og uviktige.</li>
+        <li>Oppgaven er veldig godt skrevet og strukturert, og det er veldig enkelt å lese oppgaven og forstå innholdet.</li>
+        <li>Du viser at du har veldig god forståelse for hva du har gjort.</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>2</td>
+    <td>
+      <ul>
+        <li>Oppgaven inneholder løsninger på alle deloppgaver, og de fleste løsningene er korrekte eller veldig nært korrekte.</li>
+        <li>Det er noen feil i noen løsninger, men disse er ikke fundamentale (vitner ikke om store mangler i forståelse).</li>
+        <li>Oppgaven er godt skrevet og strukturert, og det er enkelt å lese oppgaven og forstå innholdet.</li>
+        <li>Du viser at du har god forståelse for hva du har gjort i de fleste oppgavene. Det er ikke tegn på at du har alvorlige mangler i forståelse.</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>1</td>
+    <td>
+      <ul>
+        <li>Oppgaven inneholder løsninger på alle deloppgaver, men...</li>
+        <li>Noen av løsningene har feil som vitner om alvorlig mangel i forståelse, eller...</li>
+        <li>Det er vanskelig å lese og forstå hva du har gjort.</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>0</td>
+    <td>
+      <ul>
+        <li>Oppgaven mangler løsninger på noen oppgaver, eller...</li>
+        <li>Flere av løsningene vitner om alvorlige mangler i forståelse.</li>
+        <li>Det går ikke an å følge hva studentene gjør og hvorfor, eller...</li>
+        <li>Kode og/eller bruk av KI blir ikke gjort rede for.</li>
+      </ul>
+    </td>
+  </tr>
+</table>
 
 ### Plagiat og juks
 
