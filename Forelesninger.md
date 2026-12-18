@@ -30,7 +30,7 @@ Her finner du lenker til alle forelesninger på kurset. Siden oppdateres fortlø
 * F4:4 Alderspensjon 
 
 ## Forelesninger [Tema 5](temaer.md#tema5)<a name="f_t5"></a>
-* F5:| Introduksjon til Tema 5 + migrasjon 
+* F5:1 Introduksjon til Tema 5 + migrasjon 
 * F5:2 Oppslutningen om velferdsstaten 
 * F5:3 Velferdsstatens framtid
 
