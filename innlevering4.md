@@ -21,7 +21,6 @@
 Litteratur:
 - Boeri og van Ours. Kapittel 2 og 3
 - NOU 2021:9
-- [Kunze, A., Nilsen, Ø. A., (2026). Arbeidstilbudet: Kan vi få flere i arbeid? Samfunnsøkonomen, 140(5), 179–187.](https://doi.org/10.18261/sam.140.5.2)
 
 [Forelesningsnotater](forelesninger.md#f_t2)
 
