@@ -40,6 +40,7 @@ For henvendelser av administrativ art, send e-post til: <hhcampus@hjelp.uit.no>.
 - [Boeri, T. & van Ours, J. The Economics of Imperfect Labor Markets, Third Edition, Princeton](https://www.akademika.no/economics-imperfect-labor-markets-third-edition/ours-tito-boeri-jan-van/9780691208824)
 - [Norges offentlige utredninger (NOU) 2021:9 - Den norske modellen og fremtidens arbeidsliv — Utredning om tilknytningsformer og virksomhetsorganisering](https://www.regjeringen.no/no/dokumenter/nou-2021-9/id2862895/)
 - [Norges offentlige utredninger (NOU) 2011:7 - Velferd og migrasjon](https://www.regjeringen.no/no/dokumenter/nou-2011-07/id642496/)
+- [Kunze, A., Nilsen, Ø. A., (2026). Arbeidstilbudet: Kan vi få flere i arbeid? Samfunnsøkonomen, 140(5), 179–187.](https://doi.org/10.18261/sam.140.5.2)
 
 
 ## Kunngjøringer  
