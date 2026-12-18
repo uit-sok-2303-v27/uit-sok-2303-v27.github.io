@@ -21,6 +21,7 @@ Litteratur:
 - Barr. The Economics of the Welfare state. Kapitler 1 og 2
 - Boeri og van Ours. The Economics of imperfect labor markets. Kapittel 1
 - NOU - 2011:7 - Velferd og migrasjon. Den norske modellens framtid. Kapittel 3.1-3.3
+- [Kunze, A., Nilsen, Ø. A., (2026). Arbeidstilbudet: Kan vi få flere i arbeid? Samfunnsøkonomen, 140(5), 179–187.](https://doi.org/10.18261/sam.140.5.2)
 - [Forelesningsnotater](forelesninger.md#f_t1)
 - [Videoer](video.md#v_t1)
 
